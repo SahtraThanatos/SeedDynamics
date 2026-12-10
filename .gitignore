@@ -27,15 +27,6 @@ dataset/
 runs/
 results/
 
-# Neural network models
-*.pt
-*.pb
-*.onnx
-*.ckpt
-variables/
-*.index
-*.data-*
-
 # Archives
 *.zip
 *.tar.gz
